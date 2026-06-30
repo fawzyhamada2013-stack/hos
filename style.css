@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#d9eefc;
+    color:#fff;
+}
+
+#loadingScreen{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(#0d47a1,#1976d2);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+#loadingScreen h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+#loadingScreen p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+#loadingScreen button{
+    padding:15px 50px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    background:#00c853;
+    color:#fff;
+    cursor:pointer;
+}
+
+#loadingScreen button:hover{
+    background:#00a844;
+}
+
+#gameCanvas{
+    width:100vw;
+    height:100vh;
+    display:block;
+    background:#c8f7c5;
+}
+
+#hud{
+    position:fixed;
+    top:10px;
+    right:10px;
+    display:flex;
+    gap:10px;
+    z-index:100;
+}
+
+#hud div{
+    background:rgba(0,0,0,.7);
+    padding:12px 18px;
+    border-radius:8px;
+    font-size:18px;
+}
+
+#toolBar{
+    position:fixed;
+    left:0;
+    top:50%;
+    transform:translateY(-50%);
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    padding:10px;
+    background:rgba(255,255,255,.95);
+    border-radius:0 12px 12px 0;
+    z-index:100;
+}
+
+#toolBar button{
+    width:170px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1976d2;
+    color:#fff;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#toolBar button:hover{
+    background:#0d47a1;
+}
+
+#patientWindow,
+#pharmacy,
+#operationRoom,
+#ambulance,
+#pauseMenu,
+#gameOver{
+    position:fixed;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    background:#ffffff;
+    color:#222;
+    width:420px;
+    max-width:90%;
+    border-radius:15px;
+    padding:25px;
+    display:none;
+    z-index:500;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+#patientWindow h2,
+#pharmacy h2,
+#operationRoom h2,
+#ambulance h2,
+#pauseMenu h2,
+#gameOver h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#patientWindow p{
+    margin:12px 0;
+    font-size:18px;
+}
+
+#patientWindow span{
+    font-weight:bold;
+    color:#1976d2;
+}
+
+#patientWindow button,
+#pharmacy button,
+#operationRoom button,
+#ambulance button,
+#pauseMenu button,
+#gameOver button{
+    width:100%;
+    margin-top:12px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1976d2;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+}
+
+#patientWindow button:hover,
+#pharmacy button:hover,
+#operationRoom button:hover,
+#ambulance button:hover,
+#pauseMenu button:hover,
+#gameOver button:hover{
+    background:#1259a5;
+}
+
+@media(max-width:900px){
+
+#hud{
+    flex-direction:column;
+    right:5px;
+    top:5px;
+}
+
+#toolBar{
+    left:5px;
+    top:auto;
+    bottom:10px;
+    transform:none;
+    flex-wrap:wrap;
+    flex-direction:row;
+    border-radius:12px;
+}
+
+#toolBar button{
+    width:120px;
+}
+
+}

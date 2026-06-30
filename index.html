@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real Hospital Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loadingScreen">
+
+    <h1>🏥 Real Hospital Simulator</h1>
+
+    <p>محاكاة مستشفى واقعية</p>
+
+    <button id="startGame">ابدأ</button>
+
+</div>
+
+<div id="hud">
+
+    <div id="moneyBox">
+        💰 <span id="money">5000</span>
+    </div>
+
+    <div id="dayBox">
+        📅 اليوم
+        <span id="day">1</span>
+    </div>
+
+    <div id="timeBox">
+        🕒
+        <span id="time">08:00</span>
+    </div>
+
+    <div id="patientsBox">
+        🧑 المرضى:
+        <span id="patientCount">0</span>
+    </div>
+
+</div>
+
+<canvas id="gameCanvas" width="1600" height="900"></canvas>
+
+<div id="toolBar">
+
+<button id="toolMove">🚶 حركة</button>
+
+<button id="toolCheck">🩺 فحص</button>
+
+<button id="toolMedicine">💊 دواء</button>
+
+<button id="toolInjection">💉 حقنة</button>
+
+<button id="toolBandage">🩹 ضماد</button>
+
+<button id="toolScan">🩻 أشعة</button>
+
+<button id="toolBlood">🧪 تحليل</button>
+
+<button id="toolOperation">🏥 عملية</button>
+
+</div>
+
+<div id="patientWindow">
+
+<h2>بيانات المريض</h2>
+
+<p>الاسم:
+<span id="patientName"></span>
+</p>
+
+<p>العمر:
+<span id="patientAge"></span>
+</p>
+
+<p>درجة الحرارة:
+<span id="patientTemp"></span>
+</p>
+
+<p>النبض:
+<span id="patientPulse"></span>
+</p>
+
+<p>ضغط الدم:
+<span id="patientPressure"></span>
+</p>
+
+<p>التشخيص:
+<span id="diagnosis"></span>
+</p>
+
+<button id="closePatient">
+إغلاق
+</button>
+
+</div>
+
+<div id="pharmacy">
+
+<h2>الصيدلية</h2>
+
+<button id="buyMedicine">
+شراء دواء
+</button>
+
+<button id="buyInjection">
+شراء حقنة
+</button>
+
+<button id="buyBandage">
+شراء ضماد
+</button>
+
+<button id="closePharmacy">
+إغلاق
+</button>
+
+</div>
+
+<div id="operationRoom">
+
+<h2>غرفة العمليات</h2>
+
+<button id="startOperation">
+بدء العملية
+</button>
+
+<button id="cancelOperation">
+إلغاء
+</button>
+
+</div>
+
+<div id="ambulance">
+
+<h2>🚑 الإسعاف</h2>
+
+<p>
+وصول مريض جديد.
+</p>
+
+<button id="receivePatient">
+استقبال
+</button>
+
+</div>
+
+<div id="pauseMenu">
+
+<h2>إيقاف مؤقت</h2>
+
+<button id="resumeGame">
+متابعة
+</button>
+
+<button id="saveGame">
+حفظ
+</button>
+
+<button id="loadGame">
+تحميل
+</button>
+
+</div>
+
+<div id="gameOver">
+
+<h1>انتهت اللعبة</h1>
+
+<button id="restart">
+إعادة اللعب
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
